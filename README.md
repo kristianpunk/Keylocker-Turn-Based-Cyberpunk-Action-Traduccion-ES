@@ -2,7 +2,7 @@
 
 Traducción no oficial al español realizada por **kristianpunk**, compatible con la **versión de Steam** del juego.
 
-📊 **Estado del proyecto:** Versión 0.3 (30% completado - Interfaz, menús, dificultad y primeras zonas: Alcantarillas y Metro).
+📊 **Estado del proyecto:** Versión 0.6 (60% completado - Interfaz, menús, armas, objetos, dificultad y primeras zonas: Alcantarillas y Metro).
 
 ## 📥 Descarga
 1. Ve a la sección **[Releases](../../releases)** en la columna de la derecha de esta página.
